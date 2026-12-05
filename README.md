@@ -1,6 +1,6 @@
 # Peel
 
-**Files, Unwrapped.** Peel is a free Mac unarchiver from [Snack Studio](https://www.snackstud.io). Double-click a ZIP, RAR, 7z or TAR archive and it opens like a folder in Finder; preview it with Quick Look, or extract it with **Peel**, **Peel to…** and **Peel & Reveal**.
+**Files, Unwrapped.** Peel is a free Mac unarchiver from Snack Studio. Double-click a ZIP, RAR, 7z or TAR archive and it opens like a folder in Finder; preview it with Quick Look, or extract it with **Peel**, **Peel to…** and **Peel & Reveal**.
 
 [filesunwrapped.com](https://filesunwrapped.com) · [Download](https://github.com/SnackStudio/peel-releases/releases/latest) · [Support](https://filesunwrapped.com/support) · [Privacy](https://filesunwrapped.com/privacy)
 
@@ -13,6 +13,8 @@ brew install --cask snackstudio/tap/peel
 ```
 
 Peel updates itself: **Peel ▸ Check for Updates…**
+
+The command-line engine behind Peel is a separate download: `brew install snackstudio/tap/rind` installs the `peel` tool and `libpeel` for macOS and Linux (see [filesunwrapped.com/developers](https://filesunwrapped.com/developers)).
 
 ## What it opens
 
@@ -31,6 +33,6 @@ Peel never writes outside the folder you extract to: entries like `../` or absol
 
 ## License
 
-Peel is free to download and use. It is proprietary software of Snack Studio; this repository hosts release downloads only. Third-party components are listed in `Third-Party Notices.txt` with every release.
+Peel is free to download and use. It is proprietary software of Snack Studio; this repository hosts release downloads only. Third-party components are listed in `THIRD_PARTY_NOTICES.txt` with every release.
 
 Questions and bug reports: [Issues](https://github.com/SnackStudio/peel-releases/issues), or [hello@snackstud.io](mailto:hello@snackstud.io).
