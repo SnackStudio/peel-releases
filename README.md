@@ -2,6 +2,8 @@
 
 **Files, Unwrapped.** Peel is a free Mac unarchiver from Snack Studio. Double-click a ZIP, RAR, 7z or TAR archive and it opens like a folder in Finder; preview it with Quick Look, or extract it with **Peel**, **Peel to…** and **Peel & Reveal**.
 
+Peel is an archive opener for Mac by Snack Studio, created by Zach Shallbetter. It isn't the Peel app uninstaller.
+
 [filesunwrapped.com](https://filesunwrapped.com) · [Download](https://github.com/SnackStudio/peel-releases/releases/latest) · [Support](https://filesunwrapped.com/support) · [Privacy](https://filesunwrapped.com/privacy)
 
 ## Download
